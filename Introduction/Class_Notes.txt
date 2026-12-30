@@ -40,6 +40,58 @@ Lab Requirements :::
 		- Active GitHub Account:
 		
 			- Use the active Email ID to create an account.
+			
+			- Access the Training_Documents Repository 
+				- https://github.com/PL-DevOps-Cloud-040127/Training_Documentation
+				
+			- Fork the Repository and Sync
+			
+			
+	2. Create AWS Free Tier Account :::
+	
+		- https://aws.amazon.com/resources/create-account/
+	
+		Purpose -> Create AWS EC2 Instances(Linux VMs) to Manage Open-Source DevOps Tools & Services.	
+		
+		1. Active Email_ID 
+		2. Active Mobile Number 
+		3. Payment - Credit/Debit Card/UPI Mode - 2 INR - Initial Verification
+		4. PAN Card Verification
+		
+		- Account Type - Personal Account - Basic
+		
+	
+	3. Create DockerHub Account :::
+	
+		- Purpose --> To maintain the Container Images 
+		
+		- https://hub.docker.com/
+		
+	4. Visual Studio Code on Local Machine 
+		
+		https://code.visualstudio.com/download
+
+	
+	5. Setup SSH Agent on Local Windows Machine 
+	
+	
+		- SSH Connection to Remote Linux Servers 
+		
+			- Use Mac/Linux Terminal to Access the Remote Servers 
+			
+			- Windows Users can use SSH Agent to Access the Remote Servers 
+			
+				- MobaXterm
+					- 
+				- Putty
+	
+
+	
+	
+		
+		
+			
+			
 		
 			
 	
